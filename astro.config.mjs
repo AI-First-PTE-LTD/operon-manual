@@ -53,6 +53,11 @@ export default defineConfig({
           items: [{ autogenerate: { directory: 'bookkeeping' } }],
         },
         {
+          label: 'AI bookkeeping',
+          translations: { 'zh-CN': 'AI 记账' },
+          items: [{ autogenerate: { directory: 'bookkeeping-ai' } }],
+        },
+        {
           label: 'CRM',
           translations: { 'zh-CN': 'CRM' },
           items: [{ autogenerate: { directory: 'crm' } }],

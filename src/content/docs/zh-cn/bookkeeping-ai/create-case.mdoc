@@ -1,0 +1,60 @@
+---
+title: "新建公司和案子"
+description: "登记客户、GST 和银行户口，再为这一年开一个记账案子。"
+sidebar:
+  order: 2
+---
+
+一年的账放在一个记账案子里，先有公司，再有案子。客户已在系统里时，核对 GST 设置和银行户口，然后直接[新建案子](#新建案子)。
+
+## 新建公司
+
+{% steps %}
+
+1. 打开 **客户 › 公司**（Clients › Companies），选 **新建公司**（New company）。
+2. 填写名称、UEN、成立日期和财年结束日。账目的期间由财年结束日决定。
+3. 选 **创建**（Create）。
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/new-company" caption="新建一家公司。" /%}
+
+## 设置 GST 和银行户口
+
+打开这家公司，在公司页填好两个部分。
+
+**GST。** 选择公司是否登记了 GST。已登记的，填写 GST 号、生效日期、申报频率和季度周期，再选 **保存 GST 设置**（Save GST settings）。AI 据此决定税码和申报期。
+
+{% screenshot id="bookkeeping-ai/company-gst" caption="按季申报的公司的 GST 设置。" /%}
+
+**银行户口。** 逐个添加户口，填写币种、银行和户口号，选 **登记户口**（Add to register）。有了户口号，系统才认得出一份对账单属于哪个户口。
+
+{% screenshot id="bookkeeping-ai/company-bank" caption="添加一个银行户口。" /%}
+
+## 新建案子
+
+{% steps %}
+
+1. 在公司的 **案子**（Cases）页签，选 **开立案子**（Start a Case）。
+2. 案子类型选 **Bookkeeping**。
+3. **指派给**（Assigned to）选做账的会计。
+4. **会计期间**（Accounting period）选财年，本例为 **FY2025**。
+5. 选 **创建案子**（Create Case），再打开案子和它的工作台。
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/new-case" caption="FY2025 的记账案子。" /%}
+
+{% aside type="note" %}
+只有建案子的人、案子的负责人和做过这个案子的人能打开账目。其他人会看到 **不是这个案子的参与人**；把案子改派给对方即可。
+{% /aside %}
+
+## 设置本位币
+
+工作台提示期间未开时，选好 **本位币**（Home currency），再选 **保存**（Save）。期间随即打开。
+
+{% screenshot id="bookkeeping-ai/home-currency" caption="设好本位币，会计期间就打开。" /%}
+
+新公司还要在 **公司设置 › 公司档案** 填 **首个财年结束日**（First financial year end）。新创公司税务豁免按它计算。
+
+{% screenshot id="bookkeeping-ai/company-profile" caption="公司档案里的财务设置。" /%}

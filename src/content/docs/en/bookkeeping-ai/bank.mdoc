@@ -1,0 +1,38 @@
+---
+title: "Sign the bank reconciliations"
+description: "Check that every account agrees with its statement, then submit all months together."
+sidebar:
+  order: 9
+---
+
+Open **2 Daily books › Bank**. Each account has its own reconciliation, with one box for each month.
+
+{% screenshot id="bookkeeping-ai/bank-ready" caption="The SGD account agrees with the statement for the whole year." /%}
+
+Check for each account:
+
+- **Difference** is 0.00.
+- **Bank lines to action** reads **All recorded**.
+- **Reconciling items** are explained.
+
+If the difference is not 0.00, look first for a missing statement or a statement read twice, then for lines under **Needs action**.
+
+## Sign all months together
+
+{% steps %}
+
+1. Select **Submit or sign off months**.
+2. Check the list. Every month that agrees is already ticked; **Open month** shows one month in full.
+3. Confirm at the bottom of the list.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/submit-months" caption="Two accounts and twelve months: 24 reconciliations." /%}
+
+An accountant submits the months for review, and the manager signs them. A person with reviewer rights signs directly.
+
+## If something changes after signing
+
+A change to a signed month makes its reconciliation out of date, and it must be signed again. To withdraw a signature, open the month, select **Revoke sign-off** and give a reason.
+
+{% screenshot id="bookkeeping-ai/revoke-sign-off" caption="Withdrawing a signature needs a reason." /%}

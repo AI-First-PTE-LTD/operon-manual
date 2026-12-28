@@ -1,0 +1,73 @@
+---
+title: "Ask Frank and the client"
+description: "Record what the client said, let Frank propose the entry, and confirm the card."
+sidebar:
+  order: 7
+---
+
+Frank is the AI bookkeeper. After the run, Frank answers questions about the books and proposes corrections. Nothing Frank proposes is posted before it is confirmed.
+
+## The client query list
+
+What only the client can answer is on the list under **Client queries**. Each question names the bank line or document and says how the amount is booked for now.
+
+{% screenshot id="bookkeeping-ai/client-queries" caption="The client query list after the run." /%}
+
+- **Share in portal** shows the selected questions to the client in the client portal.
+- **Copy list**, **Export Excel** and **Print / Save as PDF** are for sending them another way.
+- **Add a question** and **Request documents** add your own.
+
+Nothing is sent to the client automatically.
+
+## Record the answer
+
+{% steps %}
+
+1. On the question, select **Record answer**.
+2. Under **What the client said**, write the facts, and attach documents if there are any.
+3. Select **Save answer**.
+
+{% /steps %}
+
+Write what happened, not how to book it. “DEMO PAYEE is a freelance designer; the payment is for the product brochure” gives Frank what is needed.
+
+{% aside type="note" %}
+A written answer alone does not change the books. This also applies to an answer the client gives in the portal. To change the books, select **Ask Frank** and confirm the card, or correct the entry yourself. A document attached to an answer is read, and the period is booked again with it.
+{% /aside %}
+
+## Let Frank book the answer
+
+{% steps %}
+
+1. On the same question, select **Ask Frank**. The recorded answer is already in the message box.
+2. Send the message. Frank reads the books and the documents, then explains the entry, the basis and what is still open.
+3. Read the card **Changes to confirm**. Clear the tick on a row you do not agree with.
+4. Select **Confirm** to post the ticked rows, or **Decline the card** to post nothing.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/frank-card" caption="Frank proposes to move the customer deposit out of suspense, with output GST." /%}
+
+After the confirmation, Frank posts the entry and says what was changed.
+
+{% screenshot id="bookkeeping-ai/frank-posted" caption="The entry is posted, and the card says so." /%}
+
+{% aside type="caution" %}
+Read the part **What is left** before confirming. In the example, Frank assumes a local customer and a deposit that is part of the price. Were the deposit refundable, no GST would be due, and the row should not be confirmed.
+{% /aside %}
+
+## Ask for a correction
+
+Select **Ask AI** at the top to write to Frank directly, for example:
+
+- “Why is the payment of 3 September in suspense?”
+- “Office cleaning should go to Repairs and Maintenance for the whole year. Please correct the entries.”
+- “The insurance bill runs from July to June. Is the prepaid part right?”
+
+A request that changes the books always ends with a card to confirm.
+
+The tab **Standing instructions** keeps rules that Frank should follow for this company.
+
+## When Frank does not answer
+
+If the AI service has reached its usage limit, the panel says so and, when it is known, when the service is expected back. The message is saved and answered later; it need not be sent again. Entries can be made by hand in the meantime.

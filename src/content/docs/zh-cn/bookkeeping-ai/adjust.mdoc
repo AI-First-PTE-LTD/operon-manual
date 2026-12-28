@@ -1,0 +1,65 @@
+---
+title: "自己改账"
+description: "改科目、编辑或冲销分录、录入调整分录，以及带 GST 的分录怎样填。"
+sidebar:
+  order: 6
+---
+
+每一笔分录都可以手工改。改的时候要写理由，原来的记录会保留。
+
+## 改一笔分录
+
+{% steps %}
+
+1. 从复核清单、报表或银行流水打开这笔分录。
+2. 选 **编辑分录**（Edit journal）。
+3. 由单据记出的分录，先在 **改哪一行？** 选要改的行，再选正确的 **科目** 或 **GST 税码**。
+4. 写 **修改理由**，选 **保存修改**（Save changes）。
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/edit-journal" caption="把电脑包从办公费改到信息技术费用。" /%}
+
+本例中，AI 把电脑包记进 **办公及行政费用**，会计改到 **信息技术及软件费用**。金额和 GST 不变。
+
+银行流水也可以用 **更改科目…**（Change account…）和 **匹配…**（Match…）：前者改记到另一个科目，后者把流水与发票或账单对上。
+
+## 录入调整分录
+
+没有单据的事项用这个办法记，例如计提费用。
+
+{% steps %}
+
+1. 打开 **3 期末调整**。
+2. 选 **新增其他调整 › 录入调整分录**（Add other adjustment › Record adjusting entry）。
+3. 填日期、摘要和各行金额。借方与贷方须相等。
+4. 在 **理由** 写明原因，选 **记账**（Post entry）。
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/add-adjustment-menu" caption="「新增其他调整」的菜单。" /%}
+
+{% screenshot id="bookkeeping-ai/adjusting-entry" caption="董事袍金批准 8,000.00，已计提 6,000.00，补记 2,000.00。" /%}
+
+下一期需要冲回的，勾选 **自动冲回**（Reverse automatically）。
+
+## 带 GST 的分录
+
+{% aside type="caution" %}
+金额填 **含 GST** 的数，并在同一行选税码。不要自己加 GST 那一行，系统会自动拆出 GST。手工填的 GST 行没有税码，进不了 GST 申报表，还会挡住关账。
+{% /aside %}
+
+例如收到本地客户的定金 SGD 5,000.00：在 **合同负债 / 递延收入** 一行填 5,000.00，税码选 **SR**。系统记 4,587.16 到负债，412.84 到 GST。
+
+{% screenshot id="bookkeeping-ai/edit-journal-tax-code" caption="更正分录：金额含 GST，税码选在同一行。" /%}
+
+## 撤销一笔分录
+
+- **冲销分录**（Reverse journal）记一笔相反的分录。**复制为新分录**（Copy to new journal）用旧分录起一笔新的。
+- 付款与账单匹配产生的分录不能直接冲销。请到那条流水或账单上撤销匹配。
+
+## 查看改过什么
+
+选 **问 AI**（Ask AI），再选 **改动**（Changes）页签。记账完成后的每一处改动都列在这里，不论是人改的还是 Frank 改的，都写明理由。
+
+{% screenshot id="bookkeeping-ai/changes" caption="本期的改动。" /%}

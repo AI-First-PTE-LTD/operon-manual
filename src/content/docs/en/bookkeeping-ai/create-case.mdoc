@@ -1,0 +1,60 @@
+---
+title: "Create the company and the case"
+description: "Set up the client, its GST registration and bank accounts, then open a bookkeeping case for the year."
+sidebar:
+  order: 2
+---
+
+A year's books live in one bookkeeping case. The company comes first. If the client is already in Operon, check its GST settings and bank accounts and go on to [Create the case](#create-the-case).
+
+## Create the company
+
+{% steps %}
+
+1. Open **Clients › Companies** and select **New company**.
+2. Fill in the name, UEN, date of incorporation and **Financial year end**. The financial year end decides the period of the books.
+3. Select **Create**.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/new-company" caption="A new company." /%}
+
+## Set GST and bank accounts
+
+Open the company and complete two sections on its page.
+
+**GST.** Choose whether the company is GST-registered. For a registered company, enter the GST number, the effective date, the filing frequency and the quarter cycle, and select **Save GST settings**. The AI reads these to decide tax codes and the return periods.
+
+{% screenshot id="bookkeeping-ai/company-gst" caption="GST settings of a company that files quarterly." /%}
+
+**Bank accounts.** Add each account with its currency, bank and account number, and select **Add to register**. The account number lets Operon recognise which account a statement belongs to.
+
+{% screenshot id="bookkeeping-ai/company-bank" caption="Adding a bank account." /%}
+
+## Create the case
+
+{% steps %}
+
+1. On the company's **Cases** tab, select **Start a Case**.
+2. Under **Case type**, choose **Bookkeeping**.
+3. Under **Assigned to**, choose the accountant who does the books.
+4. Under **Accounting period**, choose the financial year, here **FY2025**.
+5. Select **Create Case**, then open the case and its workbench.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/new-case" caption="A bookkeeping case for FY2025." /%}
+
+{% aside type="note" %}
+Only the person who created the case, the person it is assigned to and people who have worked on it can open its books. Anyone else sees **Not a participant of this case**; reassign the case to them to let them in.
+{% /aside %}
+
+## Set the home currency
+
+If the workbench says the period is not open, choose the **Home currency** and select **Save**. The period opens at once.
+
+{% screenshot id="bookkeeping-ai/home-currency" caption="The home currency opens the accounting period." /%}
+
+A new company also needs its **First financial year end**. It is entered under **Company setup › Company Profile**, and the start-up tax exemption depends on it.
+
+{% screenshot id="bookkeeping-ai/company-profile" caption="Financial settings in the company profile." /%}

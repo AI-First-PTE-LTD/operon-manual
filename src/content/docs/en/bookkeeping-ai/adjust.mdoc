@@ -1,0 +1,65 @@
+---
+title: "Correct the books yourself"
+description: "Change an account, edit or reverse an entry, record an adjusting entry, and enter GST the right way."
+sidebar:
+  order: 6
+---
+
+Every entry can be corrected by hand. A correction asks for a reason, and the original stays on record.
+
+## Change an entry
+
+{% steps %}
+
+1. Open the entry, from the review list, a report or a bank line.
+2. Select **Edit journal**.
+3. For an entry booked from a document, choose the line under **Which line?**, then the right **Account** or **GST tax code**.
+4. Write the **Reason for the change** and select **Save changes**.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/edit-journal" caption="Moving laptop sleeves from office expense to IT expense." /%}
+
+In the example, the AI booked laptop sleeves to **Office and Administrative Expense**. The accountant moves them to **Information Technology and Software Expense**. The amount and the GST stay the same.
+
+For a bank line, **Change account…** and **Match…** do the same work: the first books the line to another account, the second matches it to an invoice or bill.
+
+## Record an adjusting entry
+
+Use this for what no document shows, such as an accrual.
+
+{% steps %}
+
+1. Open **3 Period-end adjustments**.
+2. Select **Add other adjustment › Record adjusting entry**.
+3. Enter the date, a memo and the lines. Debit and credit must be equal.
+4. Under **Why**, write the reason, and select **Post entry**.
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/add-adjustment-menu" caption="The menu for other adjustments." /%}
+
+{% screenshot id="bookkeeping-ai/adjusting-entry" caption="Directors’ fees: 8,000.00 was approved, 6,000.00 is already accrued, so 2,000.00 is added." /%}
+
+Select **Reverse automatically** when the entry should be reversed in the next period.
+
+## Entries with GST
+
+{% aside type="caution" %}
+Enter the amount **including GST** and choose the tax code on that line. Do not add a line for the GST account yourself: Operon splits off the GST. A GST line typed by hand has no tax code, does not reach the GST return and stops the close.
+{% /aside %}
+
+For a deposit of SGD 5,000.00 received from a local customer, enter 5,000.00 on **Contract Liabilities / Deferred Revenue** and choose **SR Standard-rated supply**. Operon books 4,587.16 to the liability and 412.84 to GST.
+
+{% screenshot id="bookkeeping-ai/edit-journal-tax-code" caption="Correcting an entry: the amount includes GST, and the tax code is chosen on the line." /%}
+
+## Undo an entry
+
+- **Reverse journal** posts the opposite entry. **Copy to new journal** starts a new entry from an old one.
+- An entry that records a matched payment cannot be reversed directly. Remove the match on the bank line or bill instead.
+
+## See what was changed
+
+Select **Ask AI**, then the **Changes** tab. It lists every change made after the run, by a person or by Frank, with the reason.
+
+{% screenshot id="bookkeeping-ai/changes" caption="Changes made this period." /%}
