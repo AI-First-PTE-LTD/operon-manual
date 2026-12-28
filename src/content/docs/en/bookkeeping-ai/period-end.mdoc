@@ -1,0 +1,65 @@
+---
+title: "Complete the year-end items"
+description: "Policies, fixed assets, capital allowances and income tax, in the order that avoids doing the work twice."
+sidebar:
+  order: 8
+---
+
+Step **3 Period-end adjustments** shows the year-end entries by category: depreciation, foreign currency revaluation, prepayments, accruals, income tax and others. Select a category to see its entries, and an entry number to open it.
+
+{% screenshot id="bookkeeping-ai/period-end" caption="Year-end categories. Income tax provision is selected." /%}
+
+{% aside type="caution" title="Do this before the bank reconciliations" %}
+A change to a policy, a fixed asset or the tax can change figures that were already signed. Follow the order below, and sign the bank reconciliations last.
+{% /aside %}
+
+## 1. Confirm the policies
+
+Open **Company setup › Policies**. Operon lists the policies this company needs, based on its balances.
+
+{% screenshot id="bookkeeping-ai/policies" caption="Five policies are recommended for this company." /%}
+
+Select **Use platform preset** for a standard policy, such as straight-line depreciation over three years, or **Register** to enter your own. A policy counts only after **Confirm** under **Awaiting confirmation**.
+
+{% screenshot id="bookkeeping-ai/policy-confirm" caption="A depreciation policy waiting for confirmation." /%}
+
+## 2. Complete the fixed assets
+
+Open **Company setup › Fixed Assets**. **Add an asset** for each item, or use **Prefill from prior-year ledger** or **Import template**. Assets of earlier years also need the depreciation already charged.
+
+The line **Agreement with opening balances** must read **Agreed**: cost and accumulated depreciation equal last year's closing balances.
+
+{% screenshot id="bookkeeping-ai/fixed-assets" caption="The register agrees with the opening balances." /%}
+
+## 3. Confirm the capital allowances
+
+Open **7 Filing › Tax Filing**. Under capital allowances, open each asset, check the class and the method, and select **Confirm as shown**, or change the treatment and give a reason.
+
+{% screenshot id="bookkeeping-ai/confirm-capital-allowance" caption="Capital allowance of one asset." /%}
+
+## 4. Reconfirm what changed
+
+If a figure has changed, **3 Period-end adjustments** shows the card **To reconfirm before the close**. The card names what is missing or what has changed.
+
+{% screenshot id="bookkeeping-ai/to-reconfirm" caption="The income tax waits for the capital allowances." /%}
+
+When the allowances are confirmed, select **Resolve reconfirmation**, give the reason and select **Correct to new amount**. In the example, the income tax changes from 658.00 to 522.00.
+
+## 5. Settle open invoices and bills
+
+An invoice or bill that is not fully paid at year end asks what happened to the rest. Open it from **Sales** or **Purchases** and choose:
+
+| Choice | When |
+|---|---|
+| **Still owed to us** | The customer has not paid yet. The balance stays in receivables. Bills have the same choice for what the company owes. |
+| **Record receipt** | It was paid, and the receipt is not in the books. |
+| **Collected elsewhere…** | It was paid into another account or in cash. |
+| **Write off the rest…** | It will not be paid. |
+
+{% screenshot id="bookkeeping-ai/still-owed" caption="An invoice that was paid in part." /%}
+
+## 6. Payroll
+
+If a salary was paid to a person who is not on the payroll register, open the item and choose **Add to payroll register**, **Employee on the register…** or **Not payroll**.
+
+{% screenshot id="bookkeeping-ai/payroll-payee" caption="A salary payee who is not on the register." /%}

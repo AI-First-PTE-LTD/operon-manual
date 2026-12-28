@@ -1,0 +1,55 @@
+---
+title: "Upload documents"
+description: "Which documents to upload, where to put them, and how to tell that nothing is missing."
+sidebar:
+  order: 3
+---
+
+Open **AI bookkeeping**. The start page lists what the AI needs and which settings still need an answer.
+
+{% screenshot id="bookkeeping-ai/start-page" caption="The start page before any upload." /%}
+
+Select **Upload documents**. The page has two parts: this year's documents, and prior-year material.
+
+{% screenshot id="bookkeeping-ai/upload-empty" caption="The upload page." /%}
+
+## This year's documents
+
+Drop files or a whole folder on the upload area, or select **Choose files** or **Upload a whole folder**. PDF, images, CSV, Excel and ZIP are accepted. The files can also be added to one of the four groups directly:
+
+| Group | What belongs there |
+|---|---|
+| **Statements** | Bank and e-wallet statements: every account, every month of the year. |
+| **Vouchers** | Sales invoices, supplier bills, receipts, payment advices, credit notes. |
+| **Payroll** | Payroll sheets, payslips, CPF contributions. |
+| **Other** | Contracts, loan and lease schedules, other documents. |
+
+{% aside type="tip" %}
+Prefer the bank's CSV or Excel export to a scanned statement. It is read without a model, at no cost and without reading errors.
+{% /aside %}
+
+## Prior-year material
+
+The AI learns from last year's books how this company is booked: which account a supplier goes to, which entries recur every year, and the opening balances. Choose the year, then upload:
+
+- **General ledger** of last year. This is the most important file.
+- **Bank statements** and **Supporting documents** of last year.
+- **Adjustment workbook**, **Tax computation**, **Aged reports** and **GST worksheets**, when available.
+
+When a general ledger has been read, the year is marked **Can be learned**.
+
+{% screenshot id="bookkeeping-ai/upload-done" caption="All documents uploaded: 50 for this year, and the FY2024 general ledger and adjustment workbook." /%}
+
+## Answer the setup questions
+
+Go **Back** to the start page. Under **Company setup**, each line has one of these labels:
+
+| Label | Meaning |
+|---|---|
+| **Set** | Already known. |
+| **AI sets it**, **AI posts** | The AI takes it from the documents. Check it after the run. |
+| **Your answer** | Answer it before the run, for example whether the company has prior-year books. |
+
+When nothing is left to answer, **Estimate the run** can be selected.
+
+{% screenshot id="bookkeeping-ai/start-ready" caption="Ready for the estimate: nothing left to answer." /%}

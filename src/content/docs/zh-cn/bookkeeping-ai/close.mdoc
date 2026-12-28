@@ -1,0 +1,66 @@
+---
+title: "经理复核与关账"
+description: "把案子交给经理，复核，关闭财年，完成案子。"
+sidebar:
+  order: 10
+---
+
+## 交给经理之前
+
+打开 **6 关账**（Close）。清单列出还有什么挡住关账、该由谁处理。每行有链接，打开处理的页面。
+
+{% screenshot id="bookkeeping-ai/close-waiting-for-reviewer" caption="还剩两项，都要由复核人处理。" /%}
+
+只剩复核人的事项时，会计的部分就做完了。
+
+- 会计在页面底部选 **提交经理复核**（Submit for manager review）。
+- 要直接交给某位经理：打开案子，点 **负责人**（Assigned to）的名字，选经理，需要时写备注，再选改派（Reassign）。
+
+{% screenshot id="bookkeeping-ai/assign-manager" caption="把案子改派给经理。" /%}
+
+## 经理复核
+
+打开工作台的 **4 复核**。剩下的是需要第二个人看的事项：会计手工记的分录，以及会计确认过的 Frank 卡片。
+
+{% screenshot id="bookkeeping-ai/manager-review" caption="经理看到会计自己记的分录。" /%}
+
+逐笔打开，核对科目、金额和理由。在清单上选 **确认**，或在分录里选 **批准**（Approve）。要退回，选 **提疑问…**（Query…）写明问题。
+
+{% screenshot id="bookkeeping-ai/manager-entry" caption="会计记的一笔分录，附有理由。" /%}
+
+也建议看第 **6 关账** 步的 **附理由接受的事项**：会计接受了哪些差异，理由是什么。
+
+## 关账
+
+{% steps %}
+
+1. 打开 **6 关账**。顶部显示 **可以关账：关账必过条件全部满足**。
+2. 选 **关闭财年 FY2025**（Close financial year FY2025）。点了就关账，不会再问一次。
+3. 选 **批准并完成案子**（Approve and complete the case）。案子标记为已完成。
+
+{% /steps %}
+
+{% screenshot id="bookkeeping-ai/ready-to-close" caption="条件全部满足。" /%}
+
+关账后，截至财年最后一天的账目被锁定，并保存一份当时的数字。
+
+{% screenshot id="bookkeeping-ai/case-completed" caption="财年已关账，案子已完成。" /%}
+
+{% aside type="caution" %}
+**仍要关账…**（Close anyway…）在条件没有全部满足时也能关账，但须写明理由。只有清楚剩下的是什么、并且可以接受时才用。
+{% /aside %}
+
+## 关账之后
+
+- **开下一期**（Open next period）打开下一个财年。
+- **申请重开**（Request reopen）用于关账后还要修改的情形。只有经理能重开，并须写明理由。
+- **5 报表 › GST 申报**（GST Returns）按季显示 F5 各栏。先看 **以下事项须留意**。
+
+{% screenshot id="bookkeeping-ai/gst-return" caption="最后一季的 F5 数字。" /%}
+
+- **7 申报 › 财务报表**（Financial Statements）生成财务报表。报表定稿后才能生成 **AGM 文件**。
+- **7 申报 › 税务申报**（Tax Filing）收集税务计算需要的资料，并显示还缺几项。
+
+{% screenshot id="bookkeeping-ai/filing-statements" caption="关账后生成财务报表。" /%}
+
+系统只准备这些文件，由事务所向 IRAS 和 ACRA 申报。

@@ -1,0 +1,65 @@
+---
+title: "做完年末事项"
+description: "会计政策、固定资产、资本免税额和所得税，按这个顺序做可以避免返工。"
+sidebar:
+  order: 8
+---
+
+第 **3 期末调整** 步按类别列出年末分录：折旧、外币重估、预付摊销、计提、所得税等。点类别看分录，点分录号打开。
+
+{% screenshot id="bookkeeping-ai/period-end" caption="年末类别，当前选中所得税计提。" /%}
+
+{% aside type="caution" title="先做这些，再签银行对账" %}
+改政策、固定资产或税，都可能改动已经签过的数字。请按下面的顺序做，银行对账最后才签。
+{% /aside %}
+
+## 1. 确认会计政策
+
+打开 **公司设置 › 记账政策**（Policies）。系统按公司的余额列出需要哪些政策。
+
+{% screenshot id="bookkeeping-ai/policies" caption="这家公司建议登记 5 项政策。" /%}
+
+常见的做法选 **用平台预置**（Use platform preset），例如按直线法分三年折旧；要自己写就选 **去登记**（Register）。政策须在 **待确认** 里选 **确认** 才生效。
+
+{% screenshot id="bookkeeping-ai/policy-confirm" caption="一项等待确认的折旧政策。" /%}
+
+## 2. 补齐固定资产
+
+打开 **公司设置 › 固定资产**（Fixed Assets）。用 **新增一项**（Add an asset）逐项添加，或用 **按上年总账预填**、**导入模板**。往年买的资产，还要填已经提过的折旧。
+
+**与期初勾稽** 一行须显示 **勾上**：原值和累计折旧都与上一年的期末余额相等。
+
+{% screenshot id="bookkeeping-ai/fixed-assets" caption="登记簿与期初余额一致。" /%}
+
+## 3. 确认资本免税额
+
+打开 **7 申报 › 税务申报**（Tax Filing）。在资本免税额部分逐项打开资产，核对类别和方法，选 **按所示确认**（Confirm as shown）；需要改的，改好并写明理由。
+
+{% screenshot id="bookkeeping-ai/confirm-capital-allowance" caption="一项资产的资本免税额。" /%}
+
+## 4. 重新确认变动的数字
+
+有数字变动时，**3 期末调整** 会出现 **关账前须重新确认**（To reconfirm before the close）卡片，写明缺什么或变了什么。
+
+{% screenshot id="bookkeeping-ai/to-reconfirm" caption="所得税在等资本免税额确认。" /%}
+
+资本免税额确认后，选 **处理重新确认**（Resolve reconfirmation），写明理由，再选 **按新数更正**（Correct to new amount）。本例的所得税由 658.00 改为 522.00。
+
+## 5. 处理未付清的发票和账单
+
+年末没有付清的发票或账单，要说明余额怎么回事。在 **销售** 或 **采购** 打开它，选择：
+
+| 选项 | 什么时候选 |
+|---|---|
+| **对方仍欠** | 客户还没付，余额留在应收账款。公司欠供应商的账单，也有同样的选项。 |
+| **记录收款** | 已经付了，但账上没有这笔收款。 |
+| **别处收的…** | 付进了别的户口，或付了现金。 |
+| **核销余额…** | 不会再付了。 |
+
+{% screenshot id="bookkeeping-ai/still-owed" caption="一张只付了一部分的发票。" /%}
+
+## 6. 工资
+
+工资付给了不在名册上的人时，打开该项，选 **加进工资名册**、**是名册里的员工…** 或 **不是工资**。
+
+{% screenshot id="bookkeeping-ai/payroll-payee" caption="收工资的人不在名册上。" /%}

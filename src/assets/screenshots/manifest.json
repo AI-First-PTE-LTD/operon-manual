@@ -1,5 +1,851 @@
 [
   {
+    "id": "bookkeeping-ai/accept-with-reason",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "accept-with-reason",
+    "sha256": "4ec3d5b5e1006e55bab0f25f87253bce6e6367ca24260e8d853fcb76ac47269e",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:17:55.201Z"
+  },
+  {
+    "id": "bookkeeping-ai/accept-with-reason",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "accept-with-reason",
+    "sha256": "3153c436bf4deef1ca3d0e7bf4e07f5f7adfcd7d90f9a0689fb62a09a9449bdd",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:17:56.151Z"
+  },
+  {
+    "id": "bookkeeping-ai/add-adjustment-menu",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "add-adjustment-menu",
+    "sha256": "1c9e35636a645bd7282e45f54f18a54467f0dc69b16a357b76be2a5ec42b8d00",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:41:07.683Z"
+  },
+  {
+    "id": "bookkeeping-ai/add-adjustment-menu",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "add-adjustment-menu",
+    "sha256": "710624daaea0c75e4eaeb485739bd9de0ff51cac4f39d2ec5ae24e5e9d243c58",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:41:09.027Z"
+  },
+  {
+    "id": "bookkeeping-ai/adjusting-entry",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "adjusting-entry",
+    "sha256": "f4b2c50308d375469efc04ac27b54ca168c747adbd14d6c4a957c7f5e36d5ffa",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:41:15.869Z"
+  },
+  {
+    "id": "bookkeeping-ai/adjusting-entry",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "adjusting-entry",
+    "sha256": "d98cae358273a38556582d793c459e5a997e94f813b5cb64a047dcd7f89fd3f6",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:41:16.661Z"
+  },
+  {
+    "id": "bookkeeping-ai/assign-manager",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId",
+    "anchor": "assign-manager",
+    "sha256": "ff5103ac0c05a520f98f2f3e7974e9f2d46283fe83a593b702223b4f4cf16287",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:37:11.441Z"
+  },
+  {
+    "id": "bookkeeping-ai/assign-manager",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId",
+    "anchor": "assign-manager",
+    "sha256": "5b2eaf81e091f14bfd93bb32d6cd7ffad1a8d061b290062b37d877c63b9cf91b",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:37:13.078Z"
+  },
+  {
+    "id": "bookkeeping-ai/bank-line",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "bank-line",
+    "sha256": "9cecbeb4cd7aa6f5529fc4cf4b42d37e3d23d39ea8fb7292dfd6ff910d64c97e",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:37.610Z"
+  },
+  {
+    "id": "bookkeeping-ai/bank-line",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "bank-line",
+    "sha256": "860107483ac56407794b9bc4f78a45346ad8872420589d7d581e0659d34b06fc",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:38.505Z"
+  },
+  {
+    "id": "bookkeeping-ai/bank-ready",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "bank-ready",
+    "sha256": "225d6476d4c92372f245fa3cdf87318966875e6c47c2b9a68c0e899e7bf37ff8",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:11:28.599Z"
+  },
+  {
+    "id": "bookkeeping-ai/bank-ready",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "bank-ready",
+    "sha256": "0360a0a8fe59bfd6dd4a00bf75dd53a548bbefe93e2af72f6e570a221ea7da0e",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:11:29.474Z"
+  },
+  {
+    "id": "bookkeeping-ai/case-completed",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "case-completed",
+    "sha256": "1ddc7878ae9f6dcc205ae47da3ec8aab0f514f4fd9120fbc72d2b3c5169e8b51",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:06:14.343Z"
+  },
+  {
+    "id": "bookkeeping-ai/case-completed",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "case-completed",
+    "sha256": "446a7118954dc87b3a7d4322bd342b541105e4bcf36edd347f8ad9a93e39dae8",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:06:21.493Z"
+  },
+  {
+    "id": "bookkeeping-ai/changes",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "changes",
+    "sha256": "233c533d104568960e3ee005b3d8a7243092bacbd82e7f9b96f0eb403515b963",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:47.785Z"
+  },
+  {
+    "id": "bookkeeping-ai/changes",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "changes",
+    "sha256": "64eac32577050d07e4b22d5f76072d48894d9ede451ca896271c7088be445d8c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:48.644Z"
+  },
+  {
+    "id": "bookkeeping-ai/client-queries",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "client-queries",
+    "sha256": "28344696108ebe7c883ab0965b6a3d003225be2f8f2684f9fed1a7ebba5541e2",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:27:46.104Z"
+  },
+  {
+    "id": "bookkeeping-ai/client-queries",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "client-queries",
+    "sha256": "f1eab8e2d61c6df0a07825b8dc283bc5d46a32c921a7dedab6c3ca82036dbe1d",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:27:47.003Z"
+  },
+  {
+    "id": "bookkeeping-ai/close-waiting-for-reviewer",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "close-waiting-for-reviewer",
+    "sha256": "2a6e9ab9a2f79e38e646229d14b27034e19fbd03df9ee5c90620037a17c1d365",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:35:51.242Z"
+  },
+  {
+    "id": "bookkeeping-ai/close-waiting-for-reviewer",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "close-waiting-for-reviewer",
+    "sha256": "f4a27309c42e9c08edf2225986e0922ac24d53ad3de2fad94249d80f9c925d3d",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:35:52.056Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-bank",
+    "locale": "en",
+    "route": "/clients/companies/:companyId",
+    "anchor": "company-bank",
+    "sha256": "29686edab00dd1009f7f27b18fbb070e22e3b31634147cd0ecbf2ee8f65c48ae",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:44:11.520Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-bank",
+    "locale": "zh-cn",
+    "route": "/clients/companies/:companyId",
+    "anchor": "company-bank",
+    "sha256": "afc5fdaf29b0ae8815fb4999255664c4a598f789086c034bb93ee52657c9afb9",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:44:13.117Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-gst",
+    "locale": "en",
+    "route": "/clients/companies/:companyId",
+    "anchor": "company-gst",
+    "sha256": "beb39d5ce85d4f4609f7278b88b140eb00ba072c9e7cfe91436a4a9eb18963f4",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:43:54.860Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-gst",
+    "locale": "zh-cn",
+    "route": "/clients/companies/:companyId",
+    "anchor": "company-gst",
+    "sha256": "d8752307bd084a0c202a8eb4064e361213b871c3198b1ab84cbbace42cf79e8c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:43:56.503Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-profile",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=profile",
+    "anchor": "company-profile",
+    "sha256": "206d8269a51bd404ea3964f75044c8fb7b2f8c44235e68de96ef374f9942cc86",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:48:55.267Z"
+  },
+  {
+    "id": "bookkeeping-ai/company-profile",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=profile",
+    "anchor": "company-profile",
+    "sha256": "effdbb2acf855807c5c4eae9ce19f3411be4219b7093a4983056afab21c74358",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:48:56.135Z"
+  },
+  {
+    "id": "bookkeeping-ai/confirm-capital-allowance",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=tax",
+    "anchor": "confirm-capital-allowance",
+    "sha256": "da72018720f58dc573178e8ca5e74722886f0c30ed3eead1452712126dbf0c01",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:04:09.668Z"
+  },
+  {
+    "id": "bookkeeping-ai/confirm-capital-allowance",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=tax",
+    "anchor": "confirm-capital-allowance",
+    "sha256": "70eb8f2e75da94633c8feb9e1ff1ce5b27de8a1014eb24fab5029e7b72231932",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:04:10.516Z"
+  },
+  {
+    "id": "bookkeeping-ai/edit-journal",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=journal",
+    "anchor": "edit-journal",
+    "sha256": "88b1aced08201e4c13b43f156e2725365b9b816fa4310bf6b6b08a9214385cd0",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:26:01.392Z"
+  },
+  {
+    "id": "bookkeeping-ai/edit-journal",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=journal",
+    "anchor": "edit-journal",
+    "sha256": "a8e6fd0d7d5d5fb281c33d7836250e7df34e6edfccb86dfd2c541fcca7e07f16",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:26:02.370Z"
+  },
+  {
+    "id": "bookkeeping-ai/edit-journal-tax-code",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=journal",
+    "anchor": "edit-journal-tax-code",
+    "sha256": "d7a528d12071c2b01349dc811459b1e3ec8b2084d75c5d70e18398a9709695f1",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:44:38.265Z"
+  },
+  {
+    "id": "bookkeeping-ai/edit-journal-tax-code",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=journal",
+    "anchor": "edit-journal-tax-code",
+    "sha256": "c095fc2bb5452daf5db9ee85aeedc744898e980411c05b78da1b7b1e3c02f892",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:44:39.265Z"
+  },
+  {
+    "id": "bookkeeping-ai/estimate",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "estimate",
+    "sha256": "63ee345ee85a543f538a1c92f51a2aea846f084bde7231c5c7bcee0ebcb65f84",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:09:27.885Z"
+  },
+  {
+    "id": "bookkeeping-ai/estimate",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "estimate",
+    "sha256": "9573c607db89aaa68b79ee59ff573428863978002441777de6bf75467c4303f4",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:09:28.680Z"
+  },
+  {
+    "id": "bookkeeping-ai/filing-statements",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reports",
+    "anchor": "filing-statements",
+    "sha256": "46e59a700ea38655b23951fc6f1d6791fbd7a312147bbe4ed2f6c9b292131e1d",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:06:39.967Z"
+  },
+  {
+    "id": "bookkeeping-ai/filing-statements",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reports",
+    "anchor": "filing-statements",
+    "sha256": "9dbfd5df9a3380862d01ccdbfde5207ddf2d05a9305a549a3840f3170b29a6ab",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:06:40.767Z"
+  },
+  {
+    "id": "bookkeeping-ai/fixed-assets",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=fixed-assets",
+    "anchor": "fixed-assets",
+    "sha256": "0ed9535091018dc2773617f8b65c7b86b8ecde3c287a2eb52962b23429d80534",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T22:14:35.388Z"
+  },
+  {
+    "id": "bookkeeping-ai/fixed-assets",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=fixed-assets",
+    "anchor": "fixed-assets",
+    "sha256": "7c340a240565302b6d486a11d4f8c07c1f89db1e57ff6380b79c52e16e16a9c2",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T22:14:36.268Z"
+  },
+  {
+    "id": "bookkeeping-ai/frank-card",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "frank-card",
+    "sha256": "8caa57ca3e50b235304f2426cd49da1e06e2d956a972d6e7ccd22c4d21a4b953",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:43:11.178Z"
+  },
+  {
+    "id": "bookkeeping-ai/frank-card",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "frank-card",
+    "sha256": "fc69704e61e9b0b3b22adfce0ce22f8f3076db1e98e73303c40517f1aeb0ff15",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:43:14.024Z"
+  },
+  {
+    "id": "bookkeeping-ai/frank-posted",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "frank-posted",
+    "sha256": "89c9d958815a1b394d33c37456dceb9d071723a1ecfe13bdfea48f4266d14045",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:43:27.907Z"
+  },
+  {
+    "id": "bookkeeping-ai/frank-posted",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "frank-posted",
+    "sha256": "a66ea99c2bb5305ec1305c9ee7b206f875acba1e2f5260585dab3979ca29001c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:43:30.739Z"
+  },
+  {
+    "id": "bookkeeping-ai/gst-return",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=gst",
+    "anchor": "gst-return",
+    "sha256": "8b00fe294da4f74b169a84d0eddcd02095b028914e69b1f9fb9b9376f23ab869",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:07:39.297Z"
+  },
+  {
+    "id": "bookkeeping-ai/gst-return",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=gst",
+    "anchor": "gst-return",
+    "sha256": "00341c603e84da793e9c770f11cb09d33c5f09e3cb138d0aa5daa611e0dfb45e",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-28T00:07:43.656Z"
+  },
+  {
+    "id": "bookkeeping-ai/home-currency",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "home-currency",
+    "sha256": "3222bbdaf7890bb2bb782e89fffd4b69af9e07460911303846952c2cc4e7e7b4",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:45:31.442Z"
+  },
+  {
+    "id": "bookkeeping-ai/home-currency",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "home-currency",
+    "sha256": "77b6b4300228000dc5a0a82136e0e4ff7c63336a6541b5cb23270d1704c33afe",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:45:36.314Z"
+  },
+  {
+    "id": "bookkeeping-ai/manager-entry",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "manager-entry",
+    "sha256": "23413e209112ac7e6497c6d86e861b6c98de6adfce93402f2aae4c0d5122f43b",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:39:49.639Z"
+  },
+  {
+    "id": "bookkeeping-ai/manager-entry",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "manager-entry",
+    "sha256": "ff582ee8d574cdaa80062cbea7a8eff8476bd031c84c0472f196a8d696f07bc1",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:39:50.481Z"
+  },
+  {
+    "id": "bookkeeping-ai/manager-review",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "manager-review",
+    "sha256": "39e4eac2a0024d016a313f9ab2f5fcf65a6d42edfbc6b41f5ffe44374024c912",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:38:50.419Z"
+  },
+  {
+    "id": "bookkeeping-ai/manager-review",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "manager-review",
+    "sha256": "501baf67c64881cbca321899eebef05a0069a1a03b592b3b06661c41ec480ee6",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:38:51.268Z"
+  },
+  {
+    "id": "bookkeeping-ai/new-case",
+    "locale": "en",
+    "route": "/clients/companies/:companyId",
+    "anchor": "new-case",
+    "sha256": "b0168285fb9ddeace81e8dd3f0ede05cdd5d8adcd7b7671e1a36ae4e3c2a11ff",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:44:45.972Z"
+  },
+  {
+    "id": "bookkeeping-ai/new-case",
+    "locale": "zh-cn",
+    "route": "/clients/companies/:companyId",
+    "anchor": "new-case",
+    "sha256": "b6c1958af07a3207be9f1ed31aaf0678540b96bef70e89d091e98524dfff9591",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:44:48.896Z"
+  },
+  {
+    "id": "bookkeeping-ai/new-company",
+    "locale": "en",
+    "route": "/clients/companies",
+    "anchor": "new-company",
+    "sha256": "2ba24736c107dfa38aabd1312e488a002d1447aa2746cdb6ca142fab91b44c11",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:42:59.188Z"
+  },
+  {
+    "id": "bookkeeping-ai/new-company",
+    "locale": "zh-cn",
+    "route": "/clients/companies",
+    "anchor": "new-company",
+    "sha256": "5d9eef83b9f85e24aa4695375b367659f6df0b31f6e4ee6d6eeda38606d41f37",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:43:00.777Z"
+  },
+  {
+    "id": "bookkeeping-ai/own-ledger",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=own-ledger",
+    "anchor": "own-ledger",
+    "sha256": "b6a852e66cd021fbfbaba6f3d37c31c8a8b06d2b7dc31a7f2948822fd1765405",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:10.637Z"
+  },
+  {
+    "id": "bookkeeping-ai/own-ledger",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=own-ledger",
+    "anchor": "own-ledger",
+    "sha256": "53a7a99713a72ada8ffd7d7e20e4c5e47fe32245b54cb34391502631024765dd",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:27:11.436Z"
+  },
+  {
+    "id": "bookkeeping-ai/payroll-payee",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=documents",
+    "anchor": "payroll-payee",
+    "sha256": "0611300980f0b9e0c90cd054da9d6757e88672375ec1c7872b8e6cc3f22f7cbd",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:02:36.266Z"
+  },
+  {
+    "id": "bookkeeping-ai/payroll-payee",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=documents",
+    "anchor": "payroll-payee",
+    "sha256": "8b573778948d3b9d3c36ac8ecf59e8a3f89cc3422218f51091c360144aaf35b4",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:02:37.096Z"
+  },
+  {
+    "id": "bookkeeping-ai/period-end",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "period-end",
+    "sha256": "5163475def553564976ee92efbc9337ccf2c527e32956afddb543bca5e82e409",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:06:10.251Z"
+  },
+  {
+    "id": "bookkeeping-ai/period-end",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "period-end",
+    "sha256": "f9d2dcfb88a86ea13138ab327aaf4e43e3e598a1c34b15dd5c436dbbdcfa36fe",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:06:11.061Z"
+  },
+  {
+    "id": "bookkeeping-ai/policies",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=policies",
+    "anchor": "policies",
+    "sha256": "c46b87f3fcc5a4a4ee04bb86f915ecfae13398aae1de651d7cf1da5beee5ca8c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:50:37.413Z"
+  },
+  {
+    "id": "bookkeeping-ai/policies",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=policies",
+    "anchor": "policies",
+    "sha256": "5049481d40a614de38d88936e7f142640f6c6148c37ef525fb1ddf637ade40aa",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:50:38.241Z"
+  },
+  {
+    "id": "bookkeeping-ai/policy-confirm",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=policies",
+    "anchor": "policy-confirm",
+    "sha256": "445f7ae57ce657a2efbc4ef598173153933d77abd94b675fac24deabc0aed0ad",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:53:28.593Z"
+  },
+  {
+    "id": "bookkeeping-ai/policy-confirm",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=policies",
+    "anchor": "policy-confirm",
+    "sha256": "657a98986767d2faccbc0dfaed3fa9f26485fe3617aa5c4b13bb5479c33f8fcb",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:53:29.424Z"
+  },
+  {
+    "id": "bookkeeping-ai/ready-to-close",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "ready-to-close",
+    "sha256": "871cf15f46e3f02c5d9609b1933ec40aa24d9d7c06fd6b0d69a37fffd80d3a0f",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:53:51.752Z"
+  },
+  {
+    "id": "bookkeeping-ai/ready-to-close",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=close-list&focus=year-close",
+    "anchor": "ready-to-close",
+    "sha256": "1c4ebe757393803b9353afaef543b59a3294dde0a110bf7ed56049ce4846be18",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:53:52.606Z"
+  },
+  {
+    "id": "bookkeeping-ai/report-pl",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=profit-and-loss",
+    "anchor": "report-pl",
+    "sha256": "5edfaccf4c6fd57acd11c3e9cb90beffcac44a006101b7b16892f7dddfec3ccc",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:26:41.440Z"
+  },
+  {
+    "id": "bookkeeping-ai/report-pl",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=profit-and-loss",
+    "anchor": "report-pl",
+    "sha256": "9177fafff6406e9b9dd4a8783e1c57fa09195ce1ec8ccfedfe3367daee45f170",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:26:42.298Z"
+  },
+  {
+    "id": "bookkeeping-ai/results",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=overview&focus=booking-results",
+    "anchor": "results",
+    "sha256": "ab69662088e45f39f2fad3a6966f19b6931ca01b889b3c443fb570353950c752",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:16:41.455Z"
+  },
+  {
+    "id": "bookkeeping-ai/results",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=overview&focus=booking-results",
+    "anchor": "results",
+    "sha256": "9e7d744b44643ebaa0d4f786be747e22b527e48a64dbd1a896692b8020cc6f48",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:16:42.324Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-done",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-done",
+    "sha256": "c8bb0450bfd459bf36abb9676e3af8130f3cb9462ce30effb455a67331ec1eaf",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:21:49.649Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-done",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-done",
+    "sha256": "b41e5056a250bc9cca6f67367c14129b81a7725b43b7bf747c4d9eb8a42a21e9",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:21:50.530Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-entry",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-entry",
+    "sha256": "0b914b12c73226dd9f570452b0ad971e07beb59b752b0bc638baa8734beedfd3",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:17:38.787Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-entry",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-entry",
+    "sha256": "d614319bd4601c76448f090f3932b849f4a5471f324c6877a3936fa58c56644e",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:17:39.744Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-page",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-page",
+    "sha256": "783b6e10e34cfbf7305c73a0de44c9441ab0ba639356e1798ed7f934682fb90b",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:01:21.290Z"
+  },
+  {
+    "id": "bookkeeping-ai/review-page",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=review",
+    "anchor": "review-page",
+    "sha256": "523591a503da49383eda0db07b02352bc60ff8ff572bd845dab29af10bfc1334",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:01:22.150Z"
+  },
+  {
+    "id": "bookkeeping-ai/revoke-sign-off",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "revoke-sign-off",
+    "sha256": "ccfe90b8e5f1d5e06b28f6529fd03cc2bbfec49ea292c6182c040482bf46a0e7",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:49:54.217Z"
+  },
+  {
+    "id": "bookkeeping-ai/revoke-sign-off",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "revoke-sign-off",
+    "sha256": "23666d5399be9beab334e20824150927fabc5d0ae19f7c929644ad2e13ed8246",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:49:55.049Z"
+  },
+  {
+    "id": "bookkeeping-ai/run-3",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "run-3",
+    "sha256": "e9be5c7d877c557425a3894eff99dc9e41eeccbf390449674b73104823e24169",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:10:20.665Z"
+  },
+  {
+    "id": "bookkeeping-ai/run-3",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "run-3",
+    "sha256": "f7010ee1d4131b9e68332724a8e7be5e9bc5aa2dc4b34444fb05c64f77206232",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:10:21.462Z"
+  },
+  {
+    "id": "bookkeeping-ai/start-page",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "start-page",
+    "sha256": "23aa5c0276f3f2ca2fadcf15810ce5082b3044ff10b9b904d955e9f2df736d1c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:45:59.510Z"
+  },
+  {
+    "id": "bookkeeping-ai/start-page",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "start-page",
+    "sha256": "b4628d91f7454496f19ad553688ac33694f5fd475dc71a7e952d27c91d0458bc",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:46:00.335Z"
+  },
+  {
+    "id": "bookkeeping-ai/start-ready",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "start-ready",
+    "sha256": "52cefd974c0e2ba1e66acf92da5a2aaeb8af7ec6d8b63af24314e5c6a88af355",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:09:24.686Z"
+  },
+  {
+    "id": "bookkeeping-ai/start-ready",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "start-ready",
+    "sha256": "fb9c1e048cc4cd372961821def7ffe146c2098168792bbf53453ab6740a27e02",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T19:09:25.492Z"
+  },
+  {
+    "id": "bookkeeping-ai/still-owed",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=bills&focus=sales",
+    "anchor": "still-owed",
+    "sha256": "34bd93cd8bfc9649d9b65d1d216e690d608282af1045622f03e4bd7bbc9bef27",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:46:21.778Z"
+  },
+  {
+    "id": "bookkeeping-ai/still-owed",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=bills&focus=sales",
+    "anchor": "still-owed",
+    "sha256": "649bff4111eb1cace2f27c3cf3aaafffd6fb56b3c2560ed1ccc58abad69b7217",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T21:46:22.625Z"
+  },
+  {
+    "id": "bookkeeping-ai/submit-months",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "submit-months",
+    "sha256": "2766e721fd20801be9b6bc2c872a6b70095bf4ce61c30e48759ab9fbb9dc40cb",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:23:39.385Z"
+  },
+  {
+    "id": "bookkeeping-ai/submit-months",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=reconciliation",
+    "anchor": "submit-months",
+    "sha256": "419d5f4329da48780d99088109afb9772a6a71fd0c3a7d763e9014ee78fded8b",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T20:23:40.354Z"
+  },
+  {
+    "id": "bookkeeping-ai/to-reconfirm",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "to-reconfirm",
+    "sha256": "d93617471878610ad4c4e8b24564fc6870093a9bab17ec260dd4ad05e84202de",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:03:13.142Z"
+  },
+  {
+    "id": "bookkeeping-ai/to-reconfirm",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench?tab=adjustments",
+    "anchor": "to-reconfirm",
+    "sha256": "3663fc3e0a2c4c9d6c31b8a91cc6eb11c4790c17ea4b95cf1746867e4c27292c",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T23:03:13.940Z"
+  },
+  {
+    "id": "bookkeeping-ai/upload-done",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "upload-done",
+    "sha256": "08f843c5b17b4c7d197aa9d8b0317695da6e03eace9be4e47ac01d17f2f6451d",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:47:45.968Z"
+  },
+  {
+    "id": "bookkeeping-ai/upload-done",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "upload-done",
+    "sha256": "046e2da85ed795bb5c63708f56d6228cda942929e5b544293a41eea62dfc802b",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:47:46.866Z"
+  },
+  {
+    "id": "bookkeeping-ai/upload-empty",
+    "locale": "en",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "upload-empty",
+    "sha256": "721fc17e8c279b505e87923c3dc8b4d3b8db332d914d650507e609357ca93bd0",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:46:20.327Z"
+  },
+  {
+    "id": "bookkeeping-ai/upload-empty",
+    "locale": "zh-cn",
+    "route": "/workspace/tax/cases/:caseId/workbench",
+    "anchor": "upload-empty",
+    "sha256": "f3f7ba99bc324ab3939693790e375aee068d561e8f4f59056d3fdf54cdefbfcd",
+    "operonCommit": "7316a3e90b9c2275fda32c02719fb787528f7aa3",
+    "capturedAt": "2026-12-27T18:46:21.170Z"
+  },
+  {
     "id": "bookkeeping/bank-recon-line-drawer",
     "locale": "en",
     "route": "/workspace/tax/cases/:taskId/workbench?tab=reconciliation",
